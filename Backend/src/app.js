@@ -1,0 +1,18 @@
+let express=require("express")
+const cookie= require("cookie-parser")
+const route=require('./routes/auth.routes')
+
+
+let app = express()
+app.use(express.json())
+app.use(cookie())
+
+
+
+app.get('/',(req,res)=>{
+    res.send("heyyy")
+
+})
+app.use('/api/auth',route)
+
+module.exports=app
