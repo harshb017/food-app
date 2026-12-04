@@ -1,6 +1,7 @@
 let express=require("express")
 const cookie= require("cookie-parser")
 const route=require('./routes/auth.routes')
+const foodroute=require("./routes/food.routes")
 
 
 let app = express()
@@ -14,5 +15,7 @@ app.get('/',(req,res)=>{
 
 })
 app.use('/api/auth',route)
+app.use('/api/auth',foodroute)
+
 
 module.exports=app

@@ -9,4 +9,13 @@ router.post('/user/login',usercontroller.loginuser)
 router.get('/user/logout',usercontroller.logout)
 
 
+// food partner routes
+
+
+
+router.post("/partner/add",usercontroller.addpartner)
+router.post("/partner/login",usercontroller.loginpartner)
+
+
+
 module.exports=router
