@@ -1,10 +1,15 @@
 let express=require("express")
 const cookie= require("cookie-parser")
+const cors = require("cors")
 const route=require('./routes/auth.routes')
 const foodroute=require("./routes/food.routes")
 
 
 let app = express()
+app.use(cors({
+    origin:"http://localhost:5173",
+    credentials: true
+}))
 app.use(express.json())
 app.use(cookie())
 

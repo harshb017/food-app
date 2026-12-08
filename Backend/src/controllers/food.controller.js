@@ -28,8 +28,16 @@ return res.status(201).json({
     food: fooditem
 })
 }
+async function getallfood(req,res){
+    const fooditems = await foodmodel.find({})
+    return res.status(200).json({
+        message: "all food items",
+        food: fooditems
+    })
+}
 
 
 module.exports={
-    createfood
+    createfood,
+    getallfood
 }

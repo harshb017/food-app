@@ -12,5 +12,7 @@ const upload = multer({
 
 router.post("/", foodmiddileware.authmiddleware, upload.single("video"), foodcontroller.createfood)
 
+router.get("/", foodmiddileware.authusermiddleware, foodcontroller.getallfood)
+
 
 module.exports = router
