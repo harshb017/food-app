@@ -66,7 +66,7 @@ function Home() {
     })
 
     return () => observer.disconnect()
-  }, [videos])
+  }, [foodItems])
 
   if (isLoading) {
     return <main className="reels-status">Loading food videos…</main>
